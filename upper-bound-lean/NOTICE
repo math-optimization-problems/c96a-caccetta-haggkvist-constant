@@ -1,0 +1,31 @@
+NOTICE
+======
+
+Contributions and modifications by G. Du (2026) are released under the
+Apache License, Version 2.0 (see LICENSE).
+
+This package incorporates and adapts the following third-party works:
+
+1. ainders-caccetta-haggkvist-96a-palomar (PALOMAR-2026-12-23-000081 v1)
+   Copyright (c) 2026 Anders Houlberg
+   Copyright (c) 2026 Chucheng Xiang
+   https://github.com/joangorting/ainders-caccetta-haggkvist-96a-palomar
+   Commit: 8e45dce68bef02c196f1c9ee8a7b311cd7a301df
+   License: MIT License (see LICENSE-MIT)
+
+2. LeanAportes/FeedbackFiveSixths (ChudnovskySeymourSullivan.five_sixths)
+   Copyright 2026 Gonzalo Olivares Velázquez
+   Copyright 2026 The Formal Conjectures Authors
+   https://github.com/GurdjieffTrader/lean-aportes
+   Commit: e6989dd26b2aa13fc83c991c558b2b930b26c282
+   License: Apache License, Version 2.0 (see LICENSE)
+   Modifications by G. Du (2026): Lean 4.36.0 module header and namespace adaptation.
+
+3. caccetta-haggkvist-f6 ([Xia2026b], doi:10.5281/zenodo.24792731)
+   Chucheng Xiang
+   https://github.com/xccElephant/caccetta-haggkvist-f6
+   Commit: 9e7d378a9abc53816c71663adf40506f0a810d36
+   License: CC-BY-4.0 (adapted basis/certificate data; not relicensed under Apache-2.0
+   or MIT) and MIT License (verification scripts).
+
+See THIRD_PARTY_NOTICES.md for the file-by-file license matrix.

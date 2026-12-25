@@ -1,0 +1,181 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "CH96a: Upper bound C_96 <= 1691803/5000000"
+  description: >-
+    Lean 4.36.0 upper bound C_96 <= 1691803/5000000 = 0.3383606 for the
+    Caccetta-Haggkvist directed triangle constant (constant 96a in
+    teorth/optimizationproblems), with non-vacuity lower bound 1/3 <= C_96.
+    Combines the Apache-2.0 FeedbackFiveSixths theorem
+    (beta(D) <= (5/6) gamma(D)) with the MIT CH96a finite pullback
+    formalization and a 43-block exact-integer order-6 flag-algebra
+    certificate verified in pure Nat/Int arithmetic.
+  authors:
+    - "G. Du"
+  responsible_maintainers:
+    - "G. Du"
+  license: "Apache-2.0"
+
+classification:
+  arxiv:
+    - "math.CO"
+  msc2020:
+    - "05C20"
+    - "05C35"
+
+sources:
+  - title: "Optimization problems: constant 96a (Caccetta-Haggkvist directed triangle constant)"
+    authors:
+      - "Terence Tao"
+    id: "https://github.com/teorth/optimizationproblems/blob/main/constants/96a.md"
+    type: "other"
+    location: "https://github.com/teorth/optimizationproblems/blob/main/constants/96a.md"
+    relationship: "other"
+    author_endorsement: "not-contacted"
+    note: "Problem definition and registry (maintainers: Damek Davis, Paata Ivanisvili, Terence Tao)."
+  - title: "ainders-caccetta-haggkvist-96a-palomar (PALOMAR-2026-12-23-000081 v1)"
+    authors:
+      - "Anders Houlberg"
+    id: "https://github.com/joangorting/ainders-caccetta-haggkvist-96a-palomar/tree/8e45dce68bef02c196f1c9ee8a7b311cd7a301df"
+    type: "other"
+    location: "https://github.com/joangorting/ainders-caccetta-haggkvist-96a-palomar/tree/8e45dce68bef02c196f1c9ee8a7b311cd7a301df"
+    relationship: "adapts"
+    license: "MIT"
+    author_endorsement: "not-contacted"
+    note: "Upstream Lean 4.36.0 finite pullback, extremal reduction, F6 basis indexing, coverage, and certificate bridge infrastructure (prior unstarred bound 0.33866 [Hou2026-96a])."
+  - title: "LeanAportes/FeedbackFiveSixths"
+    authors:
+      - "Gonzalo Olivares Velazquez"
+      - "The Formal Conjectures Authors"
+    id: "https://github.com/GurdjieffTrader/lean-aportes/tree/e6989dd26b2aa13fc83c991c558b2b930b26c282"
+    type: "other"
+    location: "https://github.com/GurdjieffTrader/lean-aportes/tree/e6989dd26b2aa13fc83c991c558b2b930b26c282"
+    relationship: "adapts"
+    license: "Apache-2.0"
+    author_endorsement: "not-contacted"
+    note: "Apache-2.0 Lean 4 proof of the 5/6 feedback-arc bound beta(D) <= (5/6) gamma(D)."
+  - title: "caccetta-haggkvist-f6 [Xia2026b]"
+    authors:
+      - "Chucheng Xiang"
+    id: "https://github.com/xccElephant/caccetta-haggkvist-f6/tree/9e7d378a9abc53816c71663adf40506f0a810d36"
+    type: "other"
+    location: "https://github.com/xccElephant/caccetta-haggkvist-f6/tree/9e7d378a9abc53816c71663adf40506f0a810d36"
+    relationship: "adapts"
+    license: "MIT AND CC-BY-4.0"
+    author_endorsement: "not-contacted"
+    note: "Order-6 flag-algebra inequality family and canonical F_6 basis indexing (CC-BY-4.0 data)."
+  - title: "Cycles in dense digraphs"
+    authors:
+      - "Maria Chudnovsky"
+      - "Paul Seymour"
+      - "Blair D. Sullivan"
+    id: "doi:10.1007/s00493-008-2331-z"
+    type: "paper"
+    location: "https://doi.org/10.1007/s00493-008-2331-z"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "Combinatorica 28 (2008), 1-18 (proved beta <= gamma; this package uses the stronger 5/6 bound from FeedbackFiveSixths)."
+  - title: "Applications des limites de structures combinatoires en geometrie et en theorie des graphes"
+    authors:
+      - "Remi de Joannis de Verclos"
+    id: "https://github.com/teorth/optimizationproblems/blob/main/constants/96a.md"
+    type: "other"
+    location: "Ph.D. thesis, Universite Grenoble Alpes (2018)"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "Prior unstarred upper bound 0.3390 ([dJdV2018])."
+  - title: "Exact rational/integer certificate for C_96a [Tir2026-96a-v2]"
+    authors:
+      - "Nakul Tiruviluamala"
+    id: "https://github.com/theslyprofessor/opt-certs-2026-12/tree/059163751e408b5b9ebebb0ce750ddda023480d0/C_96a_v2"
+    type: "other"
+    location: "https://github.com/theslyprofessor/opt-certs-2026-12/tree/059163751e408b5b9ebebb0ce750ddda023480d0/C_96a_v2"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "Prior starred Python-checked upper bound 84599/250000 = 0.338396*."
+
+automation:
+  methods:
+    - method: "agent"
+      description: "Assisted with Lean 4 formalization, certificate table generation, and build verification."
+
+review:
+  status: "unreviewed"
+  notes: "Unreviewed Lean 4.36.0 package."
+
+status:
+  scope: >-
+    Proves CH96a.exists_directed_triangle (every nonempty finite simple oriented graph
+    on Fin n with minimum out-degree >= (1691803/5000000) * n contains a directed triangle),
+    CH96a.C96_le (C96 <= 1691803/5000000), CH96a.C96_lt_33866 (C96 < 33866/100000), and
+    CH96a.one_third_le_C96 (1/3 <= C96) in Lean 4.36.0 with Mathlib v4.36.0. The only
+    sorry stubs are the four challenge declarations in Challenge.lean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Quot.sound"
+    - "Classical.choice"
+  main_results:
+    - declaration: "CH96a.exists_directed_triangle"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Quot.sound"
+        - "Classical.choice"
+      comparator_config: "comparator.json"
+    - declaration: "CH96a.C96_le"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Quot.sound"
+        - "Classical.choice"
+      comparator_config: "comparator.json"
+    - declaration: "CH96a.C96_lt_33866"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Quot.sound"
+        - "Classical.choice"
+      comparator_config: "comparator.json"
+    - declaration: "CH96a.one_third_le_C96"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Quot.sound"
+        - "Classical.choice"
+      comparator_config: "comparator.json"
+
+alignment:
+  mode: "full"
+  namespace: "CH96a"
+  statements:
+    - source: "Tao optimizationproblems constant 96a, finite threshold for C_96 <= 1691803/5000000"
+      lean: "CH96a.exists_directed_triangle"
+      module: "Solution"
+      status: "proved"
+    - source: "Tao optimizationproblems constant 96a, exact rational supremum bound C_96 <= 1691803/5000000"
+      lean: "CH96a.C96_le"
+      module: "Solution"
+      status: "proved"
+    - source: "Tao optimizationproblems constant 96a, corollary C_96 < 33866/100000 (0.33866)"
+      lean: "CH96a.C96_lt_33866"
+      module: "Solution"
+      status: "proved"
+    - source: "Tao optimizationproblems constant 96a, non-vacuity lower bound 1/3 <= C_96"
+      lean: "CH96a.one_third_le_C96"
+      module: "Solution"
+      status: "proved"
+
+acknowledgements: >-
+  Acknowledges Anders Houlberg ([Hou2026-96a], MIT), Gonzalo Olivares
+  Velazquez and The Formal Conjectures Authors (FeedbackFiveSixths, Apache-2.0),
+  Chucheng Xiang ([Xia2026b], MIT / CC-BY-4.0), Chudnovsky, Seymour, and Sullivan
+  ([CSS2008]), de Joannis de Verclos ([dJdV2018]), Nakul Tiruviluamala
+  ([Tir2026-96a-v2]), Terence Tao's optimizationproblems project, and the
+  Lean 4 / Mathlib4 community.
